@@ -21,10 +21,8 @@ A dedicated Android wrapper for my self-hosted LubeLogger server, where I keep v
 **[Actual-Android](https://github.com/AldogPlays/Actual-Android)**\
 A lightweight Android client for self-hosted Actual Budget, built with Kotlin and GeckoView.
 
-**[Wiremix fork](https://github.com/AldogPlays/wiremix)**\
-A personal UI adaptation of the PipeWire terminal mixer, with a five-section layout and Nix packaging.
-
-The [TrailRelay community catalog](https://github.com/AldogPlays/TrailRelay-Trails) holds the GPX data used by TrailRelay.
+**[YouTV](https://github.com/AldogPlays/YouTV)**\
+A self-hosted app that turns YouTube playlists and creator uploads into scheduled channels for Jellyfin Live TV.
 
 ## Beyond computers
 
